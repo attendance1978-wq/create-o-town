@@ -1,0 +1,15 @@
+{
+  "name": "create-o-town",
+  "version": "7.0.0",
+  "description": "Scaffold a new @o-town/server project",
+  "type": "module",
+  "bin": {
+    "create-o-town": "index.js"
+  },
+  "keywords": ["create","o-town","server","scaffold","cli","typescript","blog","dashboard","auth","landing","chat"],
+  "author": "o-town",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
